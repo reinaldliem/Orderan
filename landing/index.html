@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Rejo Manunggal — Pabrik Sandal Semarang</title>
+<meta name="description" content="CV Rejo Manunggal: pabrik sandal pria, wanita, dan anak di Semarang. Full custom dan CMT, kapasitas 30.000 pasang per bulan, MOQ 5.000 pasang per desain.">
+<meta property="og:title" content="CV Rejo Manunggal — Pabrik Sandal Semarang">
+<meta property="og:description" content="Sandal untuk merek Anda. Full custom dan CMT, 30.000 pasang per bulan.">
+<meta property="og:image" content="img/flat-monrose-thong.webp">
+<meta name="theme-color" content="#10293b">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --petrol:#1d5070; --deep:#10293b; --orange:#e2761c; --orange-ink:#a9500a;
+  --paper:#ecedea; --paper-2:#f6f6f4; --line:#cfd3d1; --ink:#15222c; --ink-2:#4a5862;
+  --tan:#9a5a33; --rose:#b98a93; --stone:#8d918f;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --wrap:min(1180px, 100% - 2*clamp(16px,4vw,40px));
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+figure{margin:0}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,3.25rem);max-width:18ch}
+h3{font-size:1.35rem;line-height:1.2}
+p{margin:0}
+.wrap{width:var(--wrap);margin-inline:auto}
+section{padding-block:clamp(64px,9vw,120px)}
+.lede{font-size:1.2rem;color:var(--ink-2);max-width:56ch}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--deep);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.6em;font:600 1rem/1 var(--body);padding:.95em 1.35em;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .15s,color .15s}
+.btn-wa{background:var(--orange);color:#1b0e02}
+.btn-wa:hover{background:#f08a33}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn svg{width:1.2em;height:1.2em;flex:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(236,237,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.brand img{height:44px;width:auto}
+.nav{display:flex;gap:22px;margin-left:auto;font-weight:500;font-size:.95rem}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--ink)}
+.lang{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;flex:none}
+.lang button{font:600 .85rem/1 var(--body);border:0;background:transparent;color:var(--ink);padding:.55em .8em;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.top .btn-wa{padding:.7em 1.05em;font-size:.92rem}
+@media (max-width:920px){.nav{display:none}.lang{margin-left:auto}}
+@media (max-width:520px){.top .btn-wa span{display:none}.top .btn-wa{padding:.6em}.brand img{height:36px}}
+
+/* hero */
+.hero{padding:0;background:var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,4vw,56px);align-items:stretch;padding-block:clamp(32px,5vw,64px)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;gap:24px;padding-block:12px}
+.hero h1{font-size:clamp(2.7rem,6.4vw,5.4rem);font-weight:800;line-height:.96;letter-spacing:-.025em;max-width:11ch}
+.hero .lede{font-size:clamp(1.08rem,1.5vw,1.25rem)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-cta .btn-ghost{color:var(--ink)}
+.hero-cta .btn-ghost:hover{background:rgba(21,34,44,.06)}
+.stage{position:relative;background:var(--petrol);border-radius:28px;min-height:520px;overflow:hidden;isolation:isolate}
+.stage .trail{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.stage .s{position:absolute;filter:drop-shadow(0 18px 22px rgba(4,16,26,.45))}
+.s1{width:64%;left:2%;top:9%;transform:rotate(-10deg)}
+.s2{width:60%;right:2%;top:40%;transform:rotate(9deg)}
+.s3{width:58%;left:6%;bottom:16%;transform:rotate(-5deg)}
+.stage figcaption{position:absolute;right:20px;bottom:16px;color:#cfe0ea;font-size:.85rem;text-align:right;max-width:22ch;line-height:1.35}
+@media (prefers-reduced-motion:no-preference){
+  .stage .s{opacity:0;animation:drop .8s cubic-bezier(.2,.8,.2,1) forwards}
+  .s1{animation-delay:.1s}.s2{animation-delay:.3s}.s3{animation-delay:.5s}
+  @keyframes drop{from{opacity:0;translate:0 -24px}to{opacity:1;translate:0 0}}
+}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
+.specs div{padding:18px 18px 20px 0}
+.specs div+div{padding-left:18px;border-left:1px solid var(--line)}
+.specs b{display:block;font:800 clamp(1.6rem,3vw,2.3rem)/1 var(--display);letter-spacing:-.02em}
+.specs span{display:block;margin-top:6px;font-size:.92rem;line-height:1.35;color:var(--ink-2)}
+@media (max-width:880px){
+  .hero .wrap{grid-template-columns:1fr}
+  .stage{min-height:0;aspect-ratio:1/1;order:-1}
+  .specs{grid-template-columns:repeat(2,1fr)}
+  .specs div:nth-child(3){padding-left:0;border-left:0}
+  .specs div:nth-child(n+3){border-top:1px solid var(--line)}
+}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);align-items:start}
+.about-text{display:grid;gap:20px}
+.about-text p{max-width:58ch;color:var(--ink-2)}
+.about-text p strong{color:var(--ink)}
+.brands{display:grid;gap:16px}
+.brandcard{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;border-radius:22px;overflow:hidden;min-height:190px}
+.brandcard .t{padding:24px;display:grid;gap:6px}
+.brandcard h3{font-size:2rem;font-weight:800}
+.brandcard p{font-size:.98rem}
+.brandcard img{width:100%;padding:16px 16px 16px 0;filter:drop-shadow(0 10px 14px rgba(0,0,0,.25))}
+.bc-monrose{background:#e9dadd}
+.bc-kayaha{background:#6b3c20;color:#f6e9dc}
+.bc-kids{background:var(--paper-2);border:1px solid var(--line)}
+.bc-kids .t{grid-column:1/-1}
+@media (max-width:880px){.about .wrap{grid-template-columns:1fr}}
+@media (max-width:460px){.brandcard{grid-template-columns:1fr}.brandcard img{padding:0 24px 20px;max-width:340px}}
+
+/* services */
+.services{background:var(--paper-2);border-block:1px solid var(--line)}
+.svc-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:48px}
+.svc-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.svc{border:1.5px solid var(--ink);border-radius:22px;padding:28px;display:grid;gap:12px;align-content:start}
+.svc.main{background:var(--deep);color:#e7eef2;border-color:var(--deep)}
+.svc h3{font-size:1.8rem;font-weight:800}
+.svc p{max-width:44ch}
+.who{width:100%;border-collapse:collapse;margin-top:28px;font-size:1rem}
+.who caption{text-align:left;font:700 1.15rem/1.3 var(--display);padding-bottom:12px}
+.who th,.who td{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line)}
+.who thead th{font-weight:600;color:var(--ink-2);font-size:.92rem}
+.who tbody th{font-weight:600}
+.who .us{font-weight:600;color:var(--petrol)}
+.who .you{color:var(--orange-ink);font-weight:600}
+.plus{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.plus li{list-style:none;padding:20px 0 0;border-top:3px solid var(--orange);font-weight:500;max-width:46ch}
+.plus{padding:0}
+@media (max-width:880px){.svc-head,.svc-cards,.plus{grid-template-columns:1fr}.who th,.who td{padding:12px 6px}}
+
+/* process */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:0;margin:48px 0 0;list-style:none;border-top:1.5px solid var(--ink)}
+.steps li{counter-increment:s;padding:18px 16px 26px 0;font-weight:500;line-height:1.35;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);display:block;font:800 2.4rem/1 var(--display);color:var(--petrol);margin-bottom:12px}
+.steps li:nth-child(n+6)::before{color:var(--orange)}
+.steps li small{display:block;color:var(--ink-2);font-weight:400;font-size:.9rem;margin-top:6px}
+.phase{display:flex;gap:28px;margin-top:18px;font-size:.92rem;color:var(--ink-2)}
+.phase i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.steps{grid-template-columns:1fr}}
+
+/* catalog */
+.catalog{background:var(--deep);color:#e4ecf0}
+.catalog .lede{color:#b2c4cf}
+.lines{display:grid;gap:22px;margin-top:48px}
+.line{display:grid;grid-template-columns:280px 1fr;gap:24px;align-items:center;border-radius:26px;padding:clamp(20px,3vw,36px);overflow:hidden}
+.line h3{font-size:1.9rem;font-weight:800}
+.line .meta{display:grid;gap:8px}
+.line .meta p{opacity:.85;max-width:34ch}
+.line .row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:clamp(8px,2vw,24px);align-items:center}
+.line .row img{filter:drop-shadow(0 12px 14px rgba(0,0,0,.3))}
+.l-monrose{background:#d9c3c8;color:#2a1a1e}
+.l-kayaha{background:#7a4626;color:#f7ebdf}
+.l-platform{background:#c9cdcb;color:var(--ink)}
+.catalog .note{margin-top:28px;color:#b2c4cf;max-width:60ch}
+@media (max-width:880px){.line{grid-template-columns:1fr}.line .row{grid-auto-flow:row;grid-template-columns:1fr 1fr}}
+
+/* factory */
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:48px}
+.mosaic figure{margin:0;position:relative;border-radius:18px;overflow:hidden;background:#d5d8d6}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;right:10px;width:fit-content;background:rgba(16,41,59,.86);color:#fff;font-size:.85rem;padding:6px 10px;border-radius:10px;line-height:1.3}
+.m1{grid-column:span 4;aspect-ratio:16/8}
+.m2{grid-column:span 2;grid-row:span 2}
+.m3,.m4{grid-column:span 2;aspect-ratio:4/3}
+.m5{grid-column:span 3;aspect-ratio:16/8}
+.m6{grid-column:span 3;aspect-ratio:16/8}
+@media (max-width:760px){.mosaic{grid-template-columns:1fr 1fr}.mosaic figure{grid-column:span 2!important;grid-row:auto!important;aspect-ratio:16/9}}
+
+/* values */
+.vmv{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px);margin-top:48px}
+.vmv h3{font-size:1.6rem;font-weight:800;padding-bottom:14px;border-bottom:1.5px solid var(--ink);margin-bottom:6px}
+.vmv ul{list-style:none;margin:0;padding:0}
+.vmv li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink-2)}
+@media (max-width:880px){.vmv{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--petrol);color:#eef4f7;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,80px);align-items:center}
+.contact h2{max-width:14ch}
+.contact .lede{color:#cfe0ea;margin-top:18px}
+.contact .hero-cta{margin-top:28px}
+.contact .hero-cta .btn-ghost{color:#fff}
+.contact .hero-cta .btn-ghost:hover{background:rgba(255,255,255,.12)}
+.contact dl{display:grid;gap:22px;margin:0}
+.contact dt{font-size:.9rem;color:#a9c4d4}
+.contact dd{margin:4px 0 0;font-size:1.12rem;font-weight:500}
+.contact dd a{text-decoration-color:rgba(255,255,255,.4);text-underline-offset:3px}
+.contact .photo{border-radius:22px;overflow:hidden;max-width:420px}
+@media (max-width:880px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:var(--deep);color:#9fb3bf;font-size:.9rem;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Lewati ke konten</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="CV Rejo Manunggal"><img src="img/logo.webp" alt="CV Rejo Manunggal" width="560" height="277"></a>
+    <nav class="nav" aria-label="Utama">
+      <a href="#tentang" data-i18n="nav.about">Tentang</a>
+      <a href="#layanan" data-i18n="nav.services">Layanan</a>
+      <a href="#katalog" data-i18n="nav.catalog">Katalog</a>
+      <a href="#pabrik" data-i18n="nav.factory">Pabrik</a>
+      <a href="#kontak" data-i18n="nav.contact">Kontak</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Bahasa / Language">
+      <button type="button" data-lang="id" aria-pressed="true">ID</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-wa js-wa" href="https://wa.me/6281285363642" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+      <span data-i18n="cta.wa.short">WhatsApp</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <h1 id="h-hero" data-i18n="hero.title">Sandal untuk merek Anda, dibuat di Semarang.</h1>
+      <p class="lede" data-i18n="hero.lede">CV Rejo Manunggal membuat sandal pria, wanita, dan anak sejak 2019. Kami mengerjakan semuanya dari desain awal sampai siap kirim, atau memproduksi dari desain yang sudah Anda punya.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa js-wa" href="https://wa.me/6281285363642" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
+          <span data-i18n="cta.wa">Tanya lewat WhatsApp</span>
+        </a>
+        <a class="btn btn-ghost" href="#katalog" data-i18n="cta.catalog">Lihat katalog</a>
+      </div>
+      <div class="specs">
+        <div><b>30.000</b><span data-i18n="spec.cap">pasang per bulan</span></div>
+        <div><b>5.000</b><span data-i18n="spec.moq">pasang minimum per desain</span></div>
+        <div><b>±80</b><span data-i18n="spec.staff">karyawan</span></div>
+        <div><b>2019</b><span data-i18n="spec.since">berdiri di Semarang</span></div>
+      </div>
+    </div>
+    <figure class="stage">
+      <svg class="trail" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="#2a6488">
+          <g transform="translate(250 60) rotate(28)"><ellipse cx="0" cy="0" rx="13" ry="17"/><ellipse cx="22" cy="6" rx="9" ry="11"/><ellipse cx="38" cy="16" rx="8" ry="10"/><ellipse cx="51" cy="29" rx="7" ry="8"/><ellipse cx="60" cy="43" rx="6" ry="7"/></g>
+          <g transform="translate(110 250) rotate(28)"><ellipse cx="0" cy="0" rx="13" ry="17"/><ellipse cx="22" cy="6" rx="9" ry="11"/><ellipse cx="38" cy="16" rx="8" ry="10"/><ellipse cx="51" cy="29" rx="7" ry="8"/><ellipse cx="60" cy="43" rx="6" ry="7"/></g>
+          <g transform="translate(300 400) rotate(28)"><ellipse cx="0" cy="0" rx="13" ry="17"/><ellipse cx="22" cy="6" rx="9" ry="11"/><ellipse cx="38" cy="16" rx="8" ry="10"/><ellipse cx="51" cy="29" rx="7" ry="8"/><ellipse cx="60" cy="43" rx="6" ry="7"/></g>
+        </g>
+        <path d="M-20 470 C 120 420, 180 300, 420 260" stroke="#e2761c" stroke-width="10" fill="none" stroke-linecap="round" opacity=".9"/>
+      </svg>
+      <img class="s s1" src="img/fisher-tan.webp" alt="Sandal platform model fisherman warna cokelat" width="538" height="254">
+      <img class="s s2" src="img/kayaha-cross.webp" alt="Sandal pria Kayaha tali silang" width="650" height="294">
+      <img class="s s3" src="img/monrose-rose.webp" alt="Sandal slide wanita Monrose motif anyaman merah muda" width="551" height="225">
+      <figcaption data-i18n="hero.cap">Semua sandal di halaman ini dibuat di pabrik kami.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="tentang" class="about" aria-labelledby="h-about">
+  <div class="wrap">
+    <div class="about-text">
+      <h2 id="h-about" data-i18n="about.title">Dari sandal wanita, kini untuk semua kaki.</h2>
+      <p data-i18n="about.p1"><strong>CV Rejo Manunggal</strong> berdiri pada 2 Agustus 2019. Awalnya kami hanya memproduksi sandal wanita yang dipasarkan sales kami di Pulau Jawa dan luar Jawa.</p>
+      <p data-i18n="about.p2">Permintaan pasar terus berkembang, dan pelanggan meminta kami membuat sandal pria dan anak juga. Sekarang kami memproduksi untuk ketiganya, dengan dua merek milik sendiri.</p>
+      <p data-i18n="about.p3">Langkah berikutnya adalah pasar luar negeri. Kami ingin pembeli di negara lain tahu bahwa sandal buatan Indonesia bisa berkualitas, nyaman dipakai, dan stylish, dan kami menjaga kualitas itu di setiap pasang.</p>
+    </div>
+    <div class="brands">
+      <article class="brandcard bc-monrose">
+        <div class="t"><h3>Monrose</h3><p data-i18n="brand.monrose">Merek kami untuk sandal wanita: slide, sandal jepit, dan model gesper.</p></div>
+        <img src="img/monrose-double.webp" alt="Sandal Monrose dengan dua gesper" width="593" height="268" loading="lazy">
+      </article>
+      <article class="brandcard bc-kayaha">
+        <div class="t"><h3>Kayaha</h3><p data-i18n="brand.kayaha">Merek kami untuk sandal pria: kulit sintetis, jahitan tepi, sol empuk.</p></div>
+        <img src="img/kayaha-strap.webp" alt="Sandal pria Kayaha dua tali" width="729" height="298" loading="lazy">
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="layanan" class="services" aria-labelledby="h-svc">
+  <div class="wrap">
+    <div class="svc-head">
+      <h2 id="h-svc" data-i18n="svc.title">Dua cara bekerja sama dengan kami.</h2>
+      <p class="lede" data-i18n="svc.lede">Pilih sesuai apa yang sudah Anda siapkan. Bedanya hanya di siapa yang membuat desain dan mencari bahan.</p>
+    </div>
+    <div class="svc-cards">
+      <article class="svc main">
+        <h3 data-i18n="svc.full.t">Full custom</h3>
+        <p data-i18n="svc.full.p">Anda cukup datang dengan ide. Desain awal, pencarian bahan, pembuatan sample, sampai produksi semuanya kami kerjakan.</p>
+      </article>
+      <article class="svc">
+        <h3 data-i18n="svc.cmt.t">CMT</h3>
+        <p data-i18n="svc.cmt.p">Desain sudah Anda punya. Kami bantu mencarikan bahan yang tepat, membuat sample, lalu melanjutkan ke produksi.</p>
+      </article>
+    </div>
+    <table class="who">
+      <caption data-i18n="who.cap">Siapa mengerjakan apa</caption>
+      <thead><tr><th scope="col" data-i18n="who.step">Tahap</th><th scope="col">Full custom</th><th scope="col">CMT</th></tr></thead>
+      <tbody>
+        <tr><th scope="row" data-i18n="who.design">Desain</th><td class="us" data-i18n="who.us">Kami</td><td class="you" data-i18n="who.you">Anda</td></tr>
+        <tr><th scope="row" data-i18n="who.material">Pencarian bahan</th><td class="us" data-i18n="who.us">Kami</td><td class="us" data-i18n="who.help">Kami bantu</td></tr>
+        <tr><th scope="row" data-i18n="who.sample">Pembuatan sample</th><td class="us" data-i18n="who.us">Kami</td><td class="us" data-i18n="who.us">Kami</td></tr>
+        <tr><th scope="row" data-i18n="who.prod">Produksi</th><td class="us" data-i18n="who.us">Kami</td><td class="us" data-i18n="who.us">Kami</td></tr>
+      </tbody>
+    </table>
+    <ul class="plus">
+      <li data-i18n="plus.1">Keinginan Anda kami wujudkan: pilihan desain, bahan, warna, dan ukuran mengikuti arahan Anda.</li>
+      <li data-i18n="plus.2">Belum punya model? Kami siapkan ide desain sandal yang nyaman dipakai.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="proses" aria-labelledby="h-proc">
+  <div class="wrap">
+    <h2 id="h-proc" data-i18n="proc.title">Dari sample hingga tiba di gudang Anda.</h2>
+    <ol class="steps">
+      <li data-i18n="st.1">Desain dan sample produk</li>
+      <li data-i18n="st.2">Pemotongan material</li>
+      <li data-i18n="st.3">Penjahitan di beberapa bagian</li>
+      <li data-i18n="st.4">Kontrol kualitas sample</li>
+      <li data-i18n="st.5">Kalkulasi harga produk</li>
+      <li data-i18n="st.6">Pengiriman sample ke Anda</li>
+      <li data-i18n="st.7">Kesepakatan harga</li>
+      <li data-i18n="st.8">Produksi massal</li>
+      <li data-i18n="st.9">Pengemasan</li>
+      <li data-i18n="st.10">Pengiriman ke Anda</li>
+    </ol>
+    <div class="phase">
+      <span><i style="background:var(--petrol)"></i><span data-i18n="phase.a">Tahap sample (1–5)</span></span>
+      <span><i style="background:var(--orange)"></i><span data-i18n="phase.b">Tahap order (6–10)</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- CATALOG -->
+<section id="katalog" class="catalog" aria-labelledby="h-cat">
+  <div class="wrap">
+    <h2 id="h-cat" data-i18n="cat.title">Contoh model yang sudah kami buat.</h2>
+    <p class="lede" style="margin-top:18px" data-i18n="cat.lede">Setiap model bisa disesuaikan bahan, warna, dan ukurannya untuk merek Anda.</p>
+    <div class="lines">
+      <article class="line l-monrose">
+        <div class="meta"><h3>Monrose</h3><p data-i18n="cat.monrose">Slide wanita dengan upper anyaman dan gesper, footbed empuk.</p></div>
+        <div class="row">
+          <img src="img/monrose-buckle.webp" alt="Slide Monrose biru muda dengan gesper" width="574" height="245" loading="lazy">
+          <img src="img/monrose-rose.webp" alt="Slide Monrose anyaman merah muda" width="551" height="225" loading="lazy">
+          <img src="img/monrose-cream.webp" alt="Slide Monrose anyaman krem" width="483" height="194" loading="lazy">
+        </div>
+      </article>
+      <article class="line l-kayaha">
+        <div class="meta"><h3>Kayaha</h3><p data-i18n="cat.kayaha">Sandal pria kulit sintetis: tali silang, dua tali, dan model jepit.</p></div>
+        <div class="row">
+          <img src="img/kayaha-cross.webp" alt="Kayaha tali silang" width="650" height="294" loading="lazy">
+          <img src="img/kayaha-strap.webp" alt="Kayaha dua tali" width="729" height="298" loading="lazy">
+          <img src="img/kayaha-thong.webp" alt="Kayaha model jepit" width="649" height="268" loading="lazy">
+        </div>
+      </article>
+      <article class="line l-platform">
+        <div class="meta"><h3 data-i18n="cat.plat.t">Sandal platform</h3><p data-i18n="cat.plat">Model fisherman dengan sol tebal bergerigi, tali gesper di belakang.</p></div>
+        <div class="row">
+          <img src="img/fisher-white.webp" alt="Sandal platform putih" width="557" height="286" loading="lazy">
+          <img src="img/fisher-tan.webp" alt="Sandal platform cokelat sol hitam" width="538" height="254" loading="lazy">
+          <img src="img/fisher-grey.webp" alt="Sandal platform abu-abu" width="573" height="255" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FACTORY -->
+<section id="pabrik" aria-labelledby="h-fac">
+  <div class="wrap">
+    <h2 id="h-fac" data-i18n="fac.title">Pabrik kami di Genuk, Semarang.</h2>
+    <p class="lede" style="margin-top:18px" data-i18n="fac.lede">Sekitar 80 orang mengerjakan pemotongan, penjahitan, perakitan, dan pengecekan di satu lokasi. Anda bisa datang dan melihat sendiri.</p>
+    <div class="mosaic">
+      <figure class="m1"><img src="img/w-line.webp" alt="Lini perakitan sandal" loading="lazy" width="1400" height="614"><figcaption data-i18n="fig.line">Lini perakitan</figcaption></figure>
+      <figure class="m2"><img src="img/f-lasting.webp" alt="Mesin cetak sandal" loading="lazy" width="860" height="1200"><figcaption data-i18n="fig.last">Mesin pembentuk</figcaption></figure>
+      <figure class="m3"><img src="img/w-cutting.webp" alt="Mesin potong bahan sandal" loading="lazy" width="1400" height="614"><figcaption data-i18n="fig.cut">Pemotongan bahan</figcaption></figure>
+      <figure class="m4"><img src="img/w-insole.webp" alt="Tumpukan insole yang sudah dipotong" loading="lazy" width="1400" height="614"><figcaption data-i18n="fig.insole">Insole siap rakit</figcaption></figure>
+      <figure class="m5"><img src="img/w-qc.webp" alt="Pekerja memeriksa sandal jadi di lantai" loading="lazy" width="1400" height="614"><figcaption data-i18n="fig.qc">Pengecekan sebelum dikemas</figcaption></figure>
+      <figure class="m6"><img src="img/w-warehouse.webp" alt="Gudang bahan dan kardus kemasan" loading="lazy" width="1400" height="614"><figcaption data-i18n="fig.wh">Gudang bahan dan kemasan</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="services" aria-labelledby="h-val">
+  <div class="wrap">
+    <h2 id="h-val" data-i18n="val.title">Cara kami bekerja.</h2>
+    <div class="vmv">
+      <div>
+        <h3 data-i18n="vis.t">Visi</h3>
+        <ul>
+          <li data-i18n="vis.1">Menjadi panutan dalam inovasi pembuatan sandal.</li>
+          <li data-i18n="vis.2">Memproduksi sandal yang berkualitas, nyaman, dan stylish.</li>
+          <li data-i18n="vis.3">Mewujudkan model sandal yang diinginkan customer dengan kualitas terjaga.</li>
+          <li data-i18n="vis.4">Terus bertumbuh dan memberi kemakmuran bagi karyawan.</li>
+          <li data-i18n="vis.5">Menjaga hubungan baik dengan customer: saling menguntungkan dan saling menghormati.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="mis.t">Misi</h3>
+        <ul>
+          <li data-i18n="mis.1">Bertanggung jawab dan berkomitmen atas kepercayaan yang diberikan.</li>
+          <li data-i18n="mis.2">Membuat sandal yang berkualitas, nyaman, dan mengikuti perkembangan zaman.</li>
+          <li data-i18n="mis.3">Terbuka terhadap kritik dan saran untuk meningkatkan kualitas.</li>
+          <li data-i18n="mis.4">Berinvestasi dalam pelatihan karyawan agar terampil dan termotivasi.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="nil.t">Nilai</h3>
+        <ul>
+          <li data-i18n="nil.1">Jujur dalam berkomunikasi.</li>
+          <li data-i18n="nil.2">Terbuka soal proses dan masalah.</li>
+          <li data-i18n="nil.3">Berkomitmen.</li>
+          <li data-i18n="nil.4">Fleksibel mengikuti kondisi pasar.</li>
+          <li data-i18n="nil.5">Membangun hubungan yang produktif untuk kesuksesan bersama.</li>
+          <li data-i18n="nil.6">Responsif terhadap semua pertanyaan.</li>
+          <li data-i18n="nil.7">Menjunjung integritas.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="kontak" class="contact" aria-labelledby="h-con">
+  <div class="wrap">
+    <div>
+      <h2 id="h-con" data-i18n="con.title">Ceritakan sandal yang ingin Anda buat.</h2>
+      <p class="lede" data-i18n="con.lede">Kirim foto referensi, perkiraan jumlah, dan target waktu. Kami balas dengan pilihan bahan dan langkah pembuatan sample.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa js-wa" href="https://wa.me/6281285363642" target="_blank" rel="noopener"><span data-i18n="cta.wa">Tanya lewat WhatsApp</span></a>
+        <a class="btn btn-ghost" href="mailto:rejomanunggal@gmail.com" data-i18n="cta.mail">Kirim email</a>
+      </div>
+    </div>
+    <dl>
+      <div><dt data-i18n="con.wa">WhatsApp</dt><dd><a class="js-wa" href="https://wa.me/6281285363642" target="_blank" rel="noopener">+62 812-8536-3642</a> <span data-i18n="con.cp">(Melydia)</span></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:rejomanunggal@gmail.com">rejomanunggal@gmail.com</a></dd></div>
+      <div><dt data-i18n="con.addr">Alamat pabrik</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Jl.+Industri+XVI+636+LIK+Bugangan+Baru+Kaligawe+Muktiharjo+Lor+Genuk+Semarang" target="_blank" rel="noopener">Jl. Industri XVI / 636, LIK Bugangan Kaligawe,<br>Muktiharjo Lor, Genuk, Semarang 50111</a></dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 CV Rejo Manunggal</span>
+    <span data-i18n="foot">Pabrik sandal pria, wanita, dan anak — Semarang, Indonesia</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var EN={
+    "skip":"Skip to content",
+    "nav.about":"About","nav.services":"Services","nav.catalog":"Catalog","nav.factory":"Factory","nav.contact":"Contact",
+    "cta.wa.short":"WhatsApp","cta.wa":"Ask on WhatsApp","cta.catalog":"See the catalog","cta.mail":"Send an email",
+    "hero.title":"Sandals for your brand, made in Semarang.",
+    "hero.lede":"CV Rejo Manunggal has made sandals for men, women and children since 2019. We handle everything from the first sketch to shipped cartons, or produce from a design you already have.",
+    "spec.cap":"pairs per month","spec.moq":"pairs minimum per design","spec.staff":"employees","spec.since":"founded in Semarang",
+    "hero.cap":"Every sandal on this page was made in our factory.",
+    "about.title":"Started with women’s sandals. Now for every foot.",
+    "about.p1":"<strong>CV Rejo Manunggal</strong> was founded on 2 August 2019. At first we made only women’s sandals, sold by our sales team across Java and the other islands.",
+    "about.p2":"As demand grew, customers asked us to make men’s and children’s sandals too. Today we produce all three, under two brands of our own.",
+    "about.p3":"Our next step is buyers abroad. We want people outside Indonesia to know that Indonesian-made sandals can be well made, comfortable and stylish, and we hold every pair to that standard.",
+    "brand.monrose":"Our women’s brand: slides, flip-flops and buckle styles.",
+    "brand.kayaha":"Our men’s brand: synthetic leather, edge stitching, cushioned soles.",
+    "svc.title":"Two ways to work with us.",
+    "svc.lede":"Choose by what you already have. The only difference is who designs the sandal and sources the materials.",
+    "svc.full.t":"Full custom","svc.full.p":"Bring an idea. We do the rest: first design, material sourcing, sampling and production.",
+    "svc.cmt.t":"CMT (cut, make, trim)","svc.cmt.p":"You have the design. We help find the right materials, make the sample, then move into production.",
+    "who.cap":"Who does what","who.step":"Stage","who.design":"Design","who.material":"Material sourcing","who.sample":"Sampling","who.prod":"Production",
+    "who.us":"Us","who.you":"You","who.help":"We help",
+    "plus.1":"Your brief, made real: design, material, colour and sizing follow your direction.",
+    "plus.2":"No model yet? We bring sandal design ideas built for comfort.",
+    "proc.title":"From sample to your warehouse.",
+    "st.1":"Design and product sample","st.2":"Material cutting","st.3":"Stitching of selected parts","st.4":"Sample quality control","st.5":"Product costing",
+    "st.6":"Sample shipped to you","st.7":"Price agreement","st.8":"Mass production","st.9":"Packing","st.10":"Shipping to you",
+    "phase.a":"Sample stage (1–5)","phase.b":"Order stage (6–10)",
+    "cat.title":"Styles we have already made.",
+    "cat.lede":"Every style can be adapted in material, colour and size for your brand.",
+    "cat.monrose":"Women’s slides with woven or buckled uppers and a soft footbed.",
+    "cat.kayaha":"Men’s synthetic-leather sandals: cross strap, double strap and thong.",
+    "cat.plat.t":"Platform sandals","cat.plat":"Fisherman styles on a thick lug sole with a buckled back strap.",
+    "fac.title":"Our factory in Genuk, Semarang.",
+    "fac.lede":"About 80 people handle cutting, stitching, assembly and inspection on one site. You are welcome to visit and see it yourself.",
+    "fig.line":"Assembly line","fig.last":"Moulding machines","fig.cut":"Material cutting","fig.insole":"Insoles ready for assembly","fig.qc":"Inspection before packing","fig.wh":"Materials and packaging store",
+    "val.title":"How we work.",
+    "vis.t":"Vision",
+    "vis.1":"To lead by example in sandal-making innovation.",
+    "vis.2":"To produce sandals that are well made, comfortable and stylish.",
+    "vis.3":"To make the styles customers ask for, at consistent quality.",
+    "vis.4":"To keep growing and share that prosperity with our employees.",
+    "vis.5":"To keep good relationships with customers: mutually beneficial and respectful.",
+    "mis.t":"Mission",
+    "mis.1":"Take responsibility for, and honour, the trust we are given.",
+    "mis.2":"Make quality, comfortable sandals that keep up with the times.",
+    "mis.3":"Welcome criticism and suggestions that improve our quality.",
+    "mis.4":"Invest in training so our people are skilled and motivated.",
+    "nil.t":"Values",
+    "nil.1":"Honest communication.","nil.2":"Open about process and problems.","nil.3":"Commitment.","nil.4":"Flexible as markets change.",
+    "nil.5":"Productive relationships for shared success.","nil.6":"Responsive to every question.","nil.7":"Integrity.",
+    "con.title":"Tell us about the sandal you want to make.",
+    "con.lede":"Send reference photos, rough quantity and target date. We reply with material options and the next steps for a sample.",
+    "con.wa":"WhatsApp","con.cp":"(Melydia)","con.addr":"Factory address",
+    "foot":"Men’s, women’s and children’s sandal factory — Semarang, Indonesia"
+  };
+  var WA={id:"Halo CV Rejo Manunggal, saya ingin bertanya tentang produksi sandal.",en:"Hello CV Rejo Manunggal, I would like to ask about sandal production."};
+  var TITLE={id:document.title,en:"CV Rejo Manunggal — Sandal Factory, Semarang, Indonesia"};
+  var nodes=[].slice.call(document.querySelectorAll("[data-i18n]"));
+  var ID={}; nodes.forEach(function(n){ID[n.getAttribute("data-i18n")]=ID[n.getAttribute("data-i18n")]||n.innerHTML;});
+  function set(lang){
+    var dict=lang==="en"?EN:ID;
+    nodes.forEach(function(n){var k=n.getAttribute("data-i18n"); if(dict[k]!=null) n.innerHTML=dict[k];});
+    document.documentElement.lang=lang; document.title=TITLE[lang];
+    document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.lang===lang));});
+    document.querySelectorAll(".js-wa").forEach(function(a){a.href="https://wa.me/6281285363642?text="+encodeURIComponent(WA[lang]);});
+    try{localStorage.setItem("rm-lang",lang);}catch(e){}
+  }
+  document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){set(b.dataset.lang);});});
+  var q=new URLSearchParams(location.search).get("lang"), saved=null;
+  try{saved=localStorage.getItem("rm-lang");}catch(e){}
+  var start=q||saved||((navigator.language||"id").toLowerCase().indexOf("id")===0?"id":"en");
+  set(start==="en"?"en":"id");
+})();
+</script>
+</body>
+</html>
